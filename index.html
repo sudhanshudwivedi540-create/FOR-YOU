@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Official Report 🤍</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      background: linear-gradient(180deg,#ffd6e8,#ffeef6);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+
+    .card{
+      background:#fff;
+      width:100%;
+      max-width:380px;
+      border-radius:20px;
+      padding:30px 25px;
+      text-align:center;
+      box-shadow:0 15px 40px rgba(0,0,0,0.15);
+      animation: fadeUp 1.2s ease;
+    }
+
+    @keyframes fadeUp{
+      from{opacity:0; transform:translateY(40px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    .title{
+      font-weight:600;
+      letter-spacing:1px;
+      color:#444;
+      margin-bottom:20px;
+    }
+
+    .heart{
+      font-size:40px;
+      margin:10px 0 20px;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse{
+      0%{transform:scale(1);}
+      50%{transform:scale(1.1);}
+      100%{transform:scale(1);}
+    }
+
+    .row{
+      display:flex;
+      justify-content:space-between;
+      margin:12px 0;
+      font-size:15px;
+      color:#555;
+    }
+
+    .row span:last-child{
+      font-weight:600;
+    }
+
+    .total{
+      margin-top:25px;
+      font-size:18px;
+      font-weight:700;
+      color:#ff4d88;
+    }
+
+    .btn{
+      margin-top:22px;
+      padding:12px 26px;
+      border:none;
+      border-radius:25px;
+      background:#ff4d88;
+      color:#fff;
+      font-size:15px;
+      cursor:pointer;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:#ff2f73;
+      transform:scale(1.05);
+    }
+
+    footer{
+      margin-top:15px;
+      font-size:11px;
+      color:#aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="title">OFFICIAL REPORT</div>
+
+    <div class="heart">🤍</div>
+
+    <div class="row">
+      <span>ITEM:</span>
+      <span>YOU</span>
+    </div>
+
+    <div class="row">
+      <span>CUTENESS:</span>
+      <span>UNLIMITED</span>
+    </div>
+
+    <div class="row">
+      <span>SWEETNESS:</span>
+      <span>OVERLOAD</span>
+    </div>
+
+    <div class="row">
+      <span>VIBE:</span>
+      <span>PERFECT</span>
+    </div>
+
+    <div class="total">TOTAL: 100% LOVELY</div>
+
+    <button class="btn" onclick="toggleMusic()">Tap to play 🎧</button>
+
+    <audio id="bgMusic">
+      <source src="Mehrama.mp3" type="audio/mpeg">
+    </audio>
+
+    <footer>Made with honesty 🤍</footer>
+  </div>
+
+  <script>
+    const music = document.getElementById("bgMusic");
+    const btn = document.querySelector(".btn");
+    let playing = false;
+
+    function toggleMusic(){
+      if(!playing){
+        music.play();
+        btn.innerText = "Pause ⏸️";
+        playing = true;
+      } else {
+        music.pause();
+        btn.innerText = "Play 🎧";
+        playing = false;
+      }
+    }
+  </script>
+
+</body>
+</html>
